@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #e63946;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.nav-links li a.active,
+.nav-links li a:hover {
+  color: #ffe66d;
+}
+.logo {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;   /* medium-bold look */
+  font-size: 24px;    /* adjust size */
+  color: #e0f616;        /* optional */
+}
+
+.btn-register {
+  background: #ffe66d;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-register:hover {
+  background: #ffd60a;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  flex-direction: column;
+  margin: 30px auto;
+  width: 90%;
+}
+
+.tab-btn {
+  background: #fff;
+  padding: 20px;
+  margin: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.tab-btn h2 {
+  margin-bottom: 5px;
+  color: #e63946;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: #e63946;
+  color: #fff;
+}
+
+.tab-btn.active h2,
+.tab-btn.active p {
+  color: #fff;
+}
+
+/* Search Bar */
+.search-bar {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.search-bar input {
+  width: 60%;
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-bar input:focus {
+  border-color: #e63946;
+  box-shadow: 0 0 5px rgba(230, 57, 70, 0.5);
+}
+
+/* Cards */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 0 40px 50px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: visible; /* ensures images can be bigger than parent */
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  color: #e63946;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* Contact Icons */
+.contact-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.contact-icons a,
+.contact-icons .delete-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-decoration: none;
+  z-index: 1;
+  transition: all 0.3s;
+}
+
+/* Call & WhatsApp buttons (show full image, no circle) */
+.contact-icons a.phone-icon img{
+  width: 50px;   /* adjust size as needed */
+  height: 50px;
+  display: block;
+}
+.contact-icons a.whatsapp-icon img {
+  width: 35px;   /* adjust size as needed */
+  height: 35px;
+  display: block;
+}
+
+/* Delete button */
+.contact-icons .delete-icon {
+  width: 40px;
+  height: 40px;
+  background: #ff4d4d;
+  color: white;
+  font-size: 1.5rem;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-icons .delete-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(255,77,77,0.7);
+}
+
+/* Urgent Requests */
+.urgent {
+  border: 2px solid #e63946;
+  background: #fff5f5;
+}
+
+/* Tab Content */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #e63946;
+}
+
+.modal-content form input,
+.modal-content form select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #b71c1c;
+}
+
+/* Donor/Needy Switch Buttons */
+.switch-section {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.switch-btn {
+  background: #eee;
+  border: none;
+  padding: 10px 25px;
+  margin: 5px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.switch-btn.active {
+  background: crimson;
+  color: white;
+  box-shadow: 0 4px 10px rgba(220, 20, 60, 0.4);
+}
+
+.switch-btn:hover {
+  transform: scale(1.05);
+}

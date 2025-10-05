@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AyuLink – Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="dashboard.js" defer></script>
+</head>
+<body>
+  <!-- ===== Navbar ===== -->
+ <header class="navbar">
+  <div class="logo-container">
+    <img src="../images/Ayulink.gif" alt="AyuLink Logo" class="logo-img">
+    <span class="logo-text">AyuLink</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="dashboard.html" class="active">Home</a></li>
+      <li><a href="../donor/donor.html">Blood Donor</a></li>
+      <li><a href="../health/health.html">Health Tracker</a></li>
+    </ul>
+  </nav>
+
+    <!-- User Account Section -->
+    <div class="user-account">
+      <div class="user-avatar" id="userAvatar">A</div>
+      <div class="user-dropdown" id="userDropdown">
+        <p><strong>Username:</strong> <span id="username">Loading...</span></p>
+        <p><strong>Email:</strong> <span id="email">Loading...</span></p>
+        <a href="../index.html">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1 class="fade-in">Welcome to <span>AyuLink</span></h1>
+      <p class="fade-in-delay">Connecting Life. Caring Health.</p>
+      <a href="../donor/donor.html" class="btn pulse">Donate Or Get Blood</a>
+      <a href="../health/health.html" class="btn pulse">Health Status</a>
+    </div>
+  </section>
+
+  <!-- ===== Features Section ===== -->
+  <section class="features">
+    <h2>What We Offer</h2>
+     <div class="floating-layer">
+    <div class="shape circle"></div>
+    <div class="shape rectangle"></div>
+    <div class="shape triangle"></div>
+    <div class="shape circle"></div>
+    <div class="shape rectangle"></div>
+    <div class="shape triangle"></div>
+    <div class="shape circle"></div>
+    <div class="shape rectangle"></div>
+    <div class="shape triangle"></div>
+    <div class="shape hexagon"></div>
+    <div class="shape pentagon"></div>
+    <!-- Add as many shapes as needed -->
+  </div>
+    <div class="feature-box">
+      <a href="login/login.html" class="card slide-up">
+        <h3>🩸 Blood Donor</h3>
+        <p>Quickly register as a donor or find donors in your city with just a click.</p>
+      </a>
+      <a href="login/login.html" class="card slide-up">
+        <h3>❤️ Health Tracker</h3>
+        <p>Log your blood pressure, sugar, weight, and allergies to track progress.</p>
+      </a>
+      <a href="login/login.html" class="card slide-up">
+        <h3>📊 Simple Dashboard</h3>
+        <p>Visualize your health stats with simple, interactive charts.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 AyuLink | Made with 💛 in India – Ronit & Rutansh</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AyuLink - Donors & Requests</title>
+  <link rel="stylesheet" href="donor.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">AyuLink</div>
+    <ul class="nav-links">
+      <li><a href="../dashboard/dashboard.html">Home</a></li>
+      <li><a href="../donor/donor.html" class="active">Donor</a></li>
+      <li><a href="../index.html">About</a></li>
+    </ul>
+    <button class="btn-register" onclick="openModal('donorModal')">+ Register as Donor</button>
+  </nav>
+
+  <!-- Tabs -->
+  <section class="switch-section">
+    <button onclick="showTab('donors', this)" id="donorsBtn" class="switch-btn active">🩸 Donors</button>
+    <button onclick="showTab('requests', this)" id="needyBtn" class="switch-btn">❤️ Needy</button>
+  </section>
+
+  <!-- Search -->
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="🔍 Search by Blood Group (e.g. A+)" onkeyup="filterCards()">
+  </div>
+
+  <!-- Donors List -->
+  <section id="donors" class="tab-content active">
+    <div class="card-container" id="donorList">
+      <div class="card">
+        <h3>Rohit Sharma</h3>
+        <p><strong>Blood Group:</strong> A+</p>
+        <p><strong>City:</strong> Mumbai</p>
+        <p><strong>Hospital:</strong> Fortis</p>
+        <p><strong>Doctor:</strong> Dr. Mehta</p>
+        <div class="contact-icons">
+          <a href="tel:9876543210" class="phone-icon" title="Call">
+            <img src="../images/call.png" alt="Call">
+          </a>
+          <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-icon" title="WhatsApp">
+            <img src="../images/whatsapp.png" alt="WhatsApp">
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Priya Verma</h3>
+        <p><strong>Blood Group:</strong> O-</p>
+        <p><strong>City:</strong> Delhi</p>
+        <p><strong>Hospital:</strong> AIIMS</p>
+        <p><strong>Doctor:</strong> Dr. Khanna</p>
+        <div class="contact-icons">
+          <a href="tel:9123456780" class="phone-icon" title="Call">
+            <img src="../images/call.png" alt="Call">
+          </a>
+          <a href="https://wa.me/919123456780" target="_blank" class="whatsapp-icon" title="WhatsApp">
+            <img src="../images/whatsapp.png"  alt="WhatsApp">
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Needy List -->
+  <section id="requests" class="tab-content">
+    <div class="card-container" id="needyList">
+      <div class="card urgent">
+        <h3>Neha Singh</h3>
+        <p><strong>Required Blood:</strong> AB+</p>
+        <p><strong>City:</strong> Lucknow</p>
+        <p><strong>Hospital:</strong> KGMU</p>
+        <p><strong>Doctor:</strong> Dr. Ramesh</p>
+        <div class="contact-icons">
+          <a href="tel:9812345678" class="phone-icon" title="Call">
+            <img src="../images/call.png" alt="Call">
+          </a>
+          <a href="https://wa.me/919812345678" target="_blank" class="whatsapp-icon" title="WhatsApp">
+            <img src="../images/whatsapp.png" alt="WhatsApp">
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Modal: Donor Registration -->
+  <div id="donorModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2>Register as Donor</h2>
+      <form id="donorForm" method="POST">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <select name="blood_group" required>
+          <option value="" disabled selected>Select Blood Group</option>
+          <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+          <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+        </select>
+        <input type="text" name="city" placeholder="City" required>
+        <input type="text" name="hospital" placeholder="Hospital" required>
+        <input type="text" name="doctor" placeholder="Doctor" required>
+        <button type="submit" class="btn">Register</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Needy Registration -->
+  <div id="needyModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2>Register as Needy</h2>
+      <form id="needyForm" method="POST">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <select name="blood_group" required>
+          <option value="" disabled selected>Select Blood Group Needed</option>
+          <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+          <option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+        </select>
+        <input type="text" name="city" placeholder="City" required>
+        <input type="text" name="hospital" placeholder="Hospital" required>
+        <input type="text" name="doctor" placeholder="Doctor" required>
+        <button type="submit" class="btn">Register</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="donor.js"></script>
+</body>
+</html>

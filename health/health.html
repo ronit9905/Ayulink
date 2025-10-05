@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Tracker - AyuLink</title>
+    <link rel="stylesheet" href="health.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <a href="../dashboard/dashboard.html" class="logo">AyuLink</a>
+        <nav>
+            <a href="#" class="nav-link active" data-view="tracker-view">Tracker</a>
+            <a href="#" class="nav-link" data-view="trends-view">Trends</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div id="tracker-view" class="view">
+            <section id="health-form-section" class="card">
+                <h2>Enter New Health Record</h2>
+                <form id="health-form" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="bp">Blood Pressure (e.g., 120/80)</label>
+                            <input type="text" id="bp" required placeholder="Systolic/Diastolic"
+                                   pattern="\d+/\d+" 
+                                   title="Please enter in format: Systolic/Diastolic (e.g., 120/80)">
+                        </div>
+                        <div class="form-group">
+                            <label for="sugar">Blood Sugar (mg/dL)</label>
+                            <input type="number" id="sugar" required placeholder="e.g., 90">
+                        </div>
+                        <div class="form-group">
+                            <label for="weight">Weight (kg)</label>
+                            <input type="number" step="0.1" id="weight" required placeholder="e.g., 70.5">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn">Save Record</button>
+                </form>
+            </section>
+            
+            <section id="health-history" class="card" style="grid-column: 1 / 3;">
+                <h2>Your Health History</h2>
+                <div class="history-table-wrapper">
+                    <table id="history-table">
+                        <thead>
+                            <tr><th>Date</th><th>BP</th><th>Sugar</th><th>Weight</th></tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <div id="trends-view" class="view" style="display: none;">
+            <section class="card">
+                <h2>Your Health Trends</h2>
+                <p id="trends-message" style="color: var(--grey-text); margin-bottom: 1.5rem;">
+                    This chart visualizes your health data over time.
+                </p>
+                <canvas id="healthChart"></canvas>
+            </section>
+        </div>
+    </main>
+
+    <script src="health.js"></script>
+</body>
+</html>
